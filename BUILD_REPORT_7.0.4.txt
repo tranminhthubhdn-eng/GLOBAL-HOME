@@ -1,0 +1,19 @@
+GLOBAL HOME 7.0.4 — BUILD REPORT
+================================
+Base: 7.0.3
+Release: 7.0.4
+Purpose: complete five previously partial locale dictionaries.
+
+Files updated:
+- public/i18n.js: complete Web/mobile dictionaries and API error dictionaries for it/nl/ru/tr/id.
+- public/app.js: browser dialog translations for it/nl/ru/tr/id.
+- test/i18n.test.js: completeness, key parity, dialog and API locale coverage checks.
+- server.js: health endpoint version and capability metadata.
+- package.json, mobile/package.json, mobile/app.json: version 7.0.4; iOS buildNumber 4; Android versionCode 4.
+- README.md and localization/release documentation.
+
+No new runtime dependencies. No paid translation service. No paid hosting.
+
+Validation: 56/56 automated tests passed. Static syntax and JSON configuration checks passed.
+
+Not a production deployment. Native app builds and device-level testing were not performed.
